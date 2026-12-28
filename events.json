@@ -1,0 +1,20 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "description": "Learn to code for free with project-based lessons.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "starredAt": "2024-01-15"
+  },
+  {
+    "name": "The Odin Project",
+    "description": "An open-source curriculum for learning web development.",
+    "url": "https://github.com/TheOdinProject/curriculum",
+    "starredAt": "2024-02-20"
+  },
+  {
+    "name": "Public APIs",
+    "description": "A collective list of free APIs for development.",
+    "url": "https://github.com/public-apis/public-apis",
+    "starredAt": "2024-03-08"
+  }
+]
